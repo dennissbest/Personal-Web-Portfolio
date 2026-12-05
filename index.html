@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dennis Best | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">Dennis Best</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="themeToggle" aria-label="Toggle theme"></butto    n></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Hi, I'm <span class="accent">Dennis Best</span></h1>
+      <p>Jazz Drummer and Web Developer.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>This Portfolio showcases my work from this class. I hope you enjoy. I will link a couple of the assignments that I am personally proud of completing here. Thank you for taking a look here.</p>
+      <div class="skills">
+        <span>Skills: </span>
+        <span>HTML,</span>
+        <span>CSS,</span>
+        <span>JavaScript,</span>
+        <span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="card">
+          <h3>Project One: Music Player</h3>
+          <p>This was the first project I build where I felt most confident in my abilities to personalize the work.</p>
+          <div class="card-links">
+            <a href="https://dennissbest.github.io/music-player/" target="_blank" rel="noopener">Project Link</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Project Two: Dad Jokes</h3>
+          <p>This Project is pretty simple. But it works!</p>
+          <div class="card-links">
+            <a href="https://dennissbest.github.io/Dad-Jokes/" target="_blank" rel="noopener">Project Link</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <a href="bestds@vcu.edu" class="btn">Email Me</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Dennis Best. Hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
